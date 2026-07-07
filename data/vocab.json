@@ -1,0 +1,184 @@
+[
+  {
+    "german": "arbeiten",
+    "english": "to work",
+    "part_of_speech": "verb",
+    "level": "B1",
+    "topic": "work",
+    "example_de": "Sie arbeitet jeden Tag im Büro.",
+    "example_en": "She works in the office every day.",
+    "starred": true
+  },
+  {
+    "german": "das Ergebnis",
+    "english": "the result",
+    "part_of_speech": "noun",
+    "level": "B1",
+    "topic": "study",
+    "example_de": "Das Ergebnis der Prüfung war sehr gut.",
+    "example_en": "The result of the exam was very good.",
+    "starred": true
+  },
+  {
+    "german": "schnell",
+    "english": "quick / fast",
+    "part_of_speech": "adjective",
+    "level": "B1",
+    "topic": "daily life",
+    "example_de": "Er fährt sehr schnell.",
+    "example_en": "He drives very fast."
+  },
+  {
+    "german": "die Entscheidung",
+    "english": "the decision",
+    "part_of_speech": "noun",
+    "level": "B1",
+    "topic": "work",
+    "example_de": "Die Entscheidung war schwer.",
+    "example_en": "The decision was difficult."
+  },
+  {
+    "german": "verstehen",
+    "english": "to understand",
+    "part_of_speech": "verb",
+    "level": "B1",
+    "topic": "communication",
+    "example_de": "Ich verstehe die Aufgabe nicht.",
+    "example_en": "I do not understand the task."
+  },
+  {
+    "german": "die Möglichkeit",
+    "english": "the possibility",
+    "part_of_speech": "noun",
+    "level": "B1",
+    "topic": "planning",
+    "example_de": "Es gibt viele Möglichkeiten.",
+    "example_en": "There are many possibilities."
+  },
+  {
+    "german": "häufig",
+    "english": "frequently / often",
+    "part_of_speech": "adverb",
+    "level": "B1",
+    "topic": "daily life",
+    "example_de": "Ich gehe häufig ins Kino.",
+    "example_en": "I often go to the cinema."
+  },
+  {
+    "german": "die Erfahrung",
+    "english": "the experience",
+    "part_of_speech": "noun",
+    "level": "B1",
+    "topic": "career",
+    "example_de": "Er hat viel Erfahrung in diesem Bereich.",
+    "example_en": "He has a lot of experience in this area."
+  },
+  {
+    "german": "fragen",
+    "english": "to ask",
+    "part_of_speech": "verb",
+    "level": "B1",
+    "topic": "communication",
+    "example_de": "Kann ich Sie etwas fragen?",
+    "example_en": "May I ask you something?"
+  },
+  {
+    "german": "der Plan",
+    "english": "the plan",
+    "part_of_speech": "noun",
+    "level": "B1",
+    "topic": "planning",
+    "example_de": "Unser Plan ist klar.",
+    "example_en": "Our plan is clear."
+  },
+  {
+    "german": "die Sitzung",
+    "english": "the meeting",
+    "part_of_speech": "noun",
+    "level": "B2",
+    "topic": "work",
+    "example_de": "Die Sitzung beginnt um neun Uhr.",
+    "example_en": "The meeting begins at nine o'clock."
+  },
+  {
+    "german": "erklären",
+    "english": "to explain",
+    "part_of_speech": "verb",
+    "level": "B2",
+    "topic": "communication",
+    "example_de": "Kannst du das bitte erklären?",
+    "example_en": "Can you please explain that?"
+  },
+  {
+    "german": "der Bereich",
+    "english": "the area / field",
+    "part_of_speech": "noun",
+    "level": "B2",
+    "topic": "career",
+    "example_de": "Er arbeitet in einem neuen Bereich.",
+    "example_en": "He works in a new field."
+  },
+  {
+    "german": "entwickeln",
+    "english": "to develop",
+    "part_of_speech": "verb",
+    "level": "B2",
+    "topic": "technology",
+    "example_de": "Die Firma entwickelt neue Software.",
+    "example_en": "The company develops new software."
+  },
+  {
+    "german": "wichtig",
+    "english": "important",
+    "part_of_speech": "adjective",
+    "level": "B2",
+    "topic": "general",
+    "example_de": "Das ist eine wichtige Information.",
+    "example_en": "That is an important piece of information."
+  },
+  {
+    "german": "die Leistung",
+    "english": "the performance / achievement",
+    "part_of_speech": "noun",
+    "level": "B2",
+    "topic": "work",
+    "example_de": "Seine Leistung war hervorragend.",
+    "example_en": "His performance was excellent."
+  },
+  {
+    "german": "verringern",
+    "english": "to reduce",
+    "part_of_speech": "verb",
+    "level": "B2",
+    "topic": "environment",
+    "example_de": "Wir müssen unseren Verbrauch verringern.",
+    "example_en": "We need to reduce our consumption."
+  },
+  {
+    "german": "die Herausforderung",
+    "english": "the challenge",
+    "part_of_speech": "noun",
+    "level": "B2",
+    "topic": "learning",
+    "example_de": "Die neue Aufgabe ist eine Herausforderung.",
+    "example_en": "The new task is a challenge."
+  },
+  {
+    "german": "besser",
+    "english": "better",
+    "part_of_speech": "adjective",
+    "level": "B2",
+    "topic": "comparison",
+    "example_de": "Heute fühlt er sich besser.",
+    "example_en": "Today he feels better."
+  },
+  {
+    "german": "zusammenarbeiten",
+    "english": "to collaborate",
+    "part_of_speech": "verb",
+    "level": "B2",
+    "topic": "teamwork",
+    "example_de": "Wir müssen mit anderen Abteilungen zusammenarbeiten.",
+    "example_en": "We need to collaborate with other departments."
+  }
+]

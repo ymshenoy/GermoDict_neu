@@ -1,0 +1,92 @@
+[
+  {
+    "timestamp": "2026-07-07 12:41:12",
+    "mode": "Star",
+    "direction": "de-en",
+    "word": "arbeiten",
+    "target": "to work",
+    "selected": "",
+    "result": "starred"
+  },
+  {
+    "timestamp": "2026-07-07 12:41:41",
+    "mode": "Quiz (write)",
+    "direction": "de-en",
+    "word": "zusammenarbeiten",
+    "target": "to collaborate",
+    "selected": "Work together",
+    "result": "incorrect"
+  },
+  {
+    "timestamp": "2026-07-07 12:41:43",
+    "mode": "Quiz (write)",
+    "direction": "de-en",
+    "word": "zusammenarbeiten",
+    "target": "to collaborate",
+    "selected": "Work together",
+    "result": "incorrect"
+  },
+  {
+    "timestamp": "2026-07-07 12:43:54",
+    "mode": "Star",
+    "direction": "de-en",
+    "word": "das Ergebnis",
+    "target": "the result",
+    "selected": "",
+    "result": "starred"
+  },
+  {
+    "timestamp": "2026-07-07 12:51:16",
+    "mode": "Quiz (write)",
+    "direction": "de-en",
+    "word": "arbeiten",
+    "target": "to work",
+    "selected": "fast",
+    "result": "incorrect"
+  },
+  {
+    "timestamp": "2026-07-07 12:51:33",
+    "mode": "Quiz (write)",
+    "direction": "de-en",
+    "word": "arbeiten",
+    "target": "to work",
+    "selected": "to work",
+    "result": "correct"
+  },
+  {
+    "timestamp": "2026-07-07 12:54:32",
+    "mode": "Quiz (write)",
+    "direction": "de-en",
+    "word": "der Bereich",
+    "target": "the area / field",
+    "selected": "area",
+    "result": "incorrect"
+  },
+  {
+    "timestamp": "2026-07-07 12:54:47",
+    "mode": "Quiz (write)",
+    "direction": "de-en",
+    "word": "die Erfahrung",
+    "target": "the experience",
+    "selected": "experience",
+    "result": "incorrect"
+  },
+  {
+    "timestamp": "2026-07-07 12:55:08",
+    "mode": "Quiz (write)",
+    "direction": "de-en",
+    "word": "die Leistung",
+    "target": "the performance / achievement",
+    "selected": "performance",
+    "result": "incorrect"
+  },
+  {
+    "timestamp": "2026-07-07 12:55:23",
+    "mode": "Quiz (write)",
+    "direction": "de-en",
+    "word": "verringern",
+    "target": "to reduce",
+    "selected": "too reduce",
+    "result": "incorrect"
+  }
+]
